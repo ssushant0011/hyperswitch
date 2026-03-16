@@ -35,7 +35,7 @@ router_env = { version = "0.1.0", path = "../router_env" }
 async-bb8-diesel = "0.2.1"
 async-trait = "0.1.79"
 bb8 = "0.8.3"
-bytes = "1.6.0"
+bytes = "1.11.1"
 config = { version = "0.14.0", features = ["toml"] }
 crc32fast = "1.4.0"
 diesel = { version = "2.2.3", default-features = false, features = ["postgres"] }
@@ -46,7 +46,7 @@ moka = { version = "0.12", features = ["future"] }
 serde = { version = "1.0.197", features = ["derive"] }
 serde_json = "1.0.115"
 thiserror = "1.0.58"
-tokio = { version = "1.37.0", features = ["rt-multi-thread"] }
+tokio = { version = "1.43.1", features = ["rt-multi-thread"] }
 
 [lints]
 workspace = true
